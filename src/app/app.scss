@@ -1,0 +1,13 @@
+:host {
+  font-family: 'Satoshi', sans-serif;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+router-outlet + app-footer {
+  margin-top: auto;
+}

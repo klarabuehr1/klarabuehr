@@ -1,0 +1,134 @@
+<app-page-container>
+  <div class="macro-hero hero-full-bleed">
+    <img class="macro-hero__image" src="assets/Macro%20to%20Micro%20Pictures%20/Thumbnail.png" alt="Macro to Micro">
+    <div class="macro-hero__copy">
+      <h1 class="macro-hero__title" appReveal>MACRO TO MICRO</h1>
+    </div>
+  </div>
+
+  <div class="macro-tags">
+    <span class="macro-tags__tag">UI/UX</span>
+    <span class="macro-tags__tag">Exhibition design</span>
+    <span class="macro-tags__tag">Interactive</span>
+    <span class="macro-tags__tag">Game</span>
+    <span class="macro-tags__tag">Microplastic</span>
+  </div>
+
+  <section class="macro-overview">
+    <h2 class="macro-overview__heading" appReveal>OVERVIEW</h2>
+    <p class="macro-overview__text" appReveal [appRevealDelay]="100">Macro to Micro is an <strong>interactive board game</strong> where players navigate a <strong>map</strong> using everyday objects as sources of microplastics (car tires, shampoo, clothing, plastic bottles).<br>
+      Each step reveals the journey through <strong>animations</strong> and additional information. Designed as a <strong>multi-player</strong> experience, the game combines learning with competition through <strong>quiz-based</strong> interactions.</p>
+  </section>
+
+  <div class="macro-info-cards">
+    <div class="macro-info-card" appReveal>
+      <img class="macro-info-card__icon" src="assets/icons/Duration.svg" alt="Duration">
+      <h3 class="macro-info-card__title">DURATION</h3>
+      <p class="macro-info-card__content">1 semester<br>03 - 08/2025</p>
+    </div>
+    <div class="macro-info-card" appReveal [appRevealDelay]="100">
+      <img class="macro-info-card__icon" src="assets/icons/Team.svg" alt="Team">
+      <h3 class="macro-info-card__title">TEAM</h3>
+      <p class="macro-info-card__content">Klara Bühr<br>Sarah Teller<br>Youngin Choi</p>
+    </div>
+    <div class="macro-info-card" appReveal [appRevealDelay]="200">
+      <img class="macro-info-card__icon" src="assets/icons/my responsibilities.svg" alt="My Responsibilities">
+      <h3 class="macro-info-card__title">MY RESPONSIBILITIES</h3>
+      <p class="macro-info-card__content">Topic Definition<br>Research<br>Concept<br>Interaction Flow<br>Prototyping<br>Implementation</p>
+    </div>
+    <div class="macro-info-card" appReveal [appRevealDelay]="300">
+      <img class="macro-info-card__icon" src="assets/icons/tools.svg" alt="Tools">
+      <h3 class="macro-info-card__title">TOOLS</h3>
+      <p class="macro-info-card__content">Figma<br>Illustrator<br>After Effects<br>ProtoPie<br>Arduino</p>
+    </div>
+  </div>
+
+  <section class="macro-process">
+    <div class="macro-process__inner">
+      <h2 class="macro-process__heading" appReveal>PROCESS</h2>
+      <div class="macro-process__columns">
+        <div class="macro-process__column" appReveal>
+          <h3 class="macro-process__step-title">01 Research</h3>
+          <img class="macro-process__image" src="assets/Macro%20to%20Micro%20Pictures%20/Research.png" alt="Research">
+          <p class="macro-process__text">We explored how microplastics enter the human body, identified key pathways, and translated the complex topic into clear, understandable steps.</p>
+        </div>
+        <div class="macro-process__column" appReveal [appRevealDelay]="100">
+          <h3 class="macro-process__step-title">02 Concept</h3>
+          <img class="macro-process__image" src="assets/Macro%20to%20Micro%20Pictures%20/Concept.png" alt="Concept">
+          <p class="macro-process__text">Based on the research, we designed an interactive board game where physical objects represent sources of microplastics, while a connected screen adds information, animations, and a quiz.</p>
+        </div>
+        <div class="macro-process__column" appReveal [appRevealDelay]="200">
+          <h3 class="macro-process__step-title">03 Implementation</h3>
+          <img class="macro-process__image" src="assets/Macro%20to%20Micro%20Pictures%20/Implementation.png" alt="Implementation">
+          <p class="macro-process__text">Game pieces trigger magnetic sensors, which start the quizzes and animations on screen. The animations were planned through detailed storyboards and then created in After Effects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="macro-outcome">
+    <h2 class="macro-outcome__heading" appReveal>FINAL OUTCOME</h2>
+
+    <div class="macro-outcome__video-wrapper" appReveal>
+      <iframe
+        class="macro-outcome__video"
+        src="https://www.youtube.com/embed/Sg4zRse2BRQ"
+        title="Macro to Micro"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="macro-outcome__row" appReveal>
+      <img class="macro-outcome__image" src="assets/Macro%20to%20Micro%20Pictures%20/Map.png" alt="Map">
+      <p class="macro-outcome__text"><strong>Game Board</strong> <br>The game board moves from left to right, starting with 1 - 4 players on the left and ending at the human field on the right. Each step acts as a possible station on the way to the human body, showing how microplastics can move through different environments and sources. Shortly before the goal, four food items highlight common sources of microplastic exposure.</p>
+    </div>
+
+    <div class="macro-outcome__row macro-outcome__row--reversed" appReveal>
+      <p class="macro-outcome__text"> <strong>Start and end</strong> <br>Overviewsections at the start and end show the scale of plastic particles. The start introduces the different particle size categories, while the final overview shows how far they can enter the body, from the lymphatic system to the brain.</p>
+      <div class="macro-outcome__image macro-outcome__image--stack">
+        <div class="macro-outcome__stack-item">
+          <span class="macro-outcome__stack-label">start</span>
+          <img class="macro-outcome__stack-img" src="assets/Macro%20to%20Micro%20Pictures%20/Start.svg" alt="Start">
+        </div>
+        <div class="macro-outcome__stack-item">
+          <span class="macro-outcome__stack-label">end</span>
+          <img class="macro-outcome__stack-img" src="assets/Macro%20to%20Micro%20Pictures%20/end.svg" alt="End">
+        </div>
+      </div>
+    </div>
+
+    <div class="macro-outcome__row" appReveal>
+      <img class="macro-outcome__image" src="assets/Macro%20to%20Micro%20Pictures%20/quiz.svg" alt="Quiz">
+      <p class="macro-outcome__text"> <strong>Quiz</strong> <br>At the beginning of each step, the player answers a quiz question about the current station. The correct answer and explanation are revealed at the end of the step, adding further information. The goal is to answer as many quiz questions correctly as possible.</p>
+    </div>
+
+    <div class="macro-outcome__row macro-outcome__row--reversed" appReveal>
+      <p class="macro-outcome__text"> <strong>Animation</strong> <br>Each step includes an animation that illustrates the path of microplastics. The final frame of one animation becomes the starting frame of the next, creating a continuous journey. At certain moments, players can interact with an object in the animation to move the story forward.</p>
+      <video #animationVideo class="macro-outcome__image macro-outcome__image--video" loop muted playsinline>
+        <source src="assets/Macro%20to%20Micro%20Pictures%20/Animation.mp4" type="video/mp4">
+        <img class="macro-outcome__image" src="assets/Macro%20to%20Micro%20Pictures%20/animation.svg" alt="Animation">
+      </video>
+    </div>
+  </section>
+
+  <section class="macro-other-projects">
+    <h2 class="macro-other-projects__heading" appReveal>OTHER PROJECTS</h2>
+    <div class="macro-other-projects__grid">
+      <div class="macro-other-projects__card" role="button" (click)="navigateToWocy()" appReveal>
+        <img class="macro-other-projects__image-placeholder" src="assets/Wocy%20Pictures/Thumbnail%20neu.png" alt="WOCY">
+        <span class="macro-other-projects__label">WOCY</span>
+      </div>
+      <div class="macro-other-projects__card" role="button" (click)="navigateToDryve()" appReveal [appRevealDelay]="100">
+        <img class="macro-other-projects__image-placeholder" src="assets/Dryve%20Pictures/Thumbnail%20Dryve.png" alt="DRYVE">
+        <span class="macro-other-projects__label">DRYVE</span>
+      </div>
+      <div class="macro-other-projects__card" role="button" (click)="navigateToSalt()" appReveal [appRevealDelay]="200">
+        <img class="macro-other-projects__image-placeholder" src="assets/Salt./Thumbnail%20Salt.png" alt="SALT.">
+        <span class="macro-other-projects__label">SALT.</span>
+      </div>
+    </div>
+  </section>
+
+</app-page-container>

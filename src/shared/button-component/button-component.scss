@@ -1,0 +1,32 @@
+@use '../shared-styles.scss' as *;
+
+:host {
+  display: block;
+}
+
+.shared-button {
+  display: inline-flex;
+  height: 48px;
+  padding: 10px 30px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 100px;
+  background: transparent;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.05);
+  color: $color-red;
+  border: 2px solid $color-red;
+  cursor: pointer;
+  font-family: $base-font-family;
+  font-size: 24px;
+  font-style: $base-font-style;
+  font-weight: 700;
+  line-height: $base-line-height;
+  transition: background-color $hover-duration ease, color $hover-duration ease, transform $hover-duration ease;
+
+  &:hover {
+    background: $color-red;
+    color: $white-text-color;
+    transform: scale($hover-button-scale);
+  }
+}

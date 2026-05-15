@@ -1,0 +1,118 @@
+<app-page-container>
+  <div class="salt-hero hero-full-bleed">
+    <img class="salt-hero__image" src="assets/Salt./Thumbnail%20Salt.png" alt="SALT.">
+    <div class="salt-hero__copy">
+      <h1 class="salt-hero__title" appReveal>SALT.</h1>
+    </div>
+  </div>
+
+  <div class="salt-tags">
+    <span class="salt-tags__tag">Workshop</span>
+    <span class="salt-tags__tag">Mechatronics</span>
+    <span class="salt-tags__tag">Arduino</span>
+    <span class="salt-tags__tag">Laser Cutting</span>
+  </div>
+
+  <section class="salt-overview">
+    <h2 class="salt-overview__heading" appReveal>OVERVIEW</h2>
+    <p class="salt-overview__text" appReveal [appRevealDelay]="100">Salt was created during a one-week mechatronics workshop. The task was to recreate a <strong>simple everyday action</strong> and give the prototype a sense of character. <br>We chose to mechatronically recreate grinding salt with a <strong>salt mill</strong>, focusing on <strong>imitating the human</strong> grip and twisting motion.</p>
+  </section>
+
+  <div class="salt-info-cards">
+    <div class="salt-info-card" appReveal>
+      <img class="salt-info-card__icon" src="assets/icons/Duration.svg" alt="Duration">
+      <h3 class="salt-info-card__title">DURATION</h3>
+      <p class="salt-info-card__content">1 week<br>03/2026</p>
+    </div>
+    <div class="salt-info-card" appReveal [appRevealDelay]="100">
+      <img class="salt-info-card__icon" src="assets/icons/Team.svg" alt="Team">
+      <h3 class="salt-info-card__title">TEAM</h3>
+      <p class="salt-info-card__content">Klara Bühr<br>Marian Roth</p>
+    </div>
+    <div class="salt-info-card" appReveal [appRevealDelay]="200">
+      <img class="salt-info-card__icon" src="assets/icons/my responsibilities.svg" alt="My Responsibilities">
+      <h3 class="salt-info-card__title">MY RESPONSIBILITIES</h3>
+      <p class="salt-info-card__content">Topic Definition<br>Concept<br>Prototyping<br>Coding</p>
+    </div>
+    <div class="salt-info-card" appReveal [appRevealDelay]="300">
+      <img class="salt-info-card__icon" src="assets/icons/tools.svg" alt="Tools">
+      <h3 class="salt-info-card__title">TOOLS</h3>
+      <p class="salt-info-card__content">Illustrator<br>Arduino<br>Laser Cutting</p>
+    </div>
+  </div>
+
+  <section class="salt-process">
+    <div class="salt-process__inner">
+      <h2 class="salt-process__heading" appReveal>PROCESS</h2>
+      <div class="salt-process__columns">
+        <div class="salt-process__column" appReveal>
+          <h3 class="salt-process__step-title">01 Sketches</h3>
+          <div class="salt-process__image-pair">
+            <img class="salt-process__image-half" src="assets/Salt./Skizzen%201.png" alt="Skizzen 1">
+            <img class="salt-process__image-half" src="assets/Salt./Skizzen%202.png" alt="Skizzen 2">
+          </div>
+          <p class="salt-process__text">We used quick sketches to explore different ideas and understand how the twisting motion of a salt grinder could be translated into a mechatronic movement.</p>
+        </div>
+        <div class="salt-process__column" appReveal [appRevealDelay]="100">
+          <h3 class="salt-process__step-title">02 First Prototypes</h3>
+          <img class="salt-process__image" src="assets/Salt./Paper%20Prototype.jpeg" alt="Paper Prototype">
+          <p class="salt-process__text">The prototypes helped us test proportions, spatial arrangement, and the first gripping mechanism. It made early weaknesses visible and helped us refine the setup.</p>
+        </div>
+        <div class="salt-process__column" appReveal [appRevealDelay]="200">
+          <h3 class="salt-process__step-title">03 Implementation</h3>
+          <img class="salt-process__image" src="assets/Salt./Implementation.png" alt="Implementation">
+          <p class="salt-process__text">During implementation, we tested motors, mechanical solutions, and gripping methods to develop the concept step by step into a functional prototype.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="salt-outcome">
+    <h2 class="salt-outcome__heading" appReveal>FINAL OUTCOME</h2>
+
+    <div class="salt-outcome__video-wrapper" appReveal>
+      <iframe
+        class="salt-outcome__video"
+        src="https://www.youtube.com/embed/6xXzGeT6_pc"
+        title="SALT."
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="salt-outcome__row" appReveal>
+      <img class="salt-outcome__image" src="assets/Salt./final%20outcome.jpg" alt="Final Outcome">
+      <p class="salt-outcome__text"> <strong>Human Gesture</strong> <br>The final prototype imitates the human gesture of using a salt grinder. Instead of rotating continuously and perfectly, the movement is slightly irregular, with small pauses and changing angles to make the interaction feel more human.</p>
+    </div>
+
+    <div class="salt-outcome__row salt-outcome__row--reversed" appReveal>
+      <p class="salt-outcome__text"> <strong>Technical Implementation</strong> <br>An Arduino controls the motor, which is triggered by a button and performs a random number of rotations. This makes the amount of salt feel slightly unpredictable, similar to being served by another person.</p>
+      <img class="salt-outcome__image" src="assets/Salt./Technik.jpg" alt="Technik">
+    </div>
+
+    <div class="salt-outcome__row" appReveal>
+      <img class="salt-outcome__image" src="assets/Salt./Ausstellung.png" alt="Ausstellung">
+      <p class="salt-outcome__text"> <strong>Exhibition Setup</strong> <br>In the exhibition, the prototype was staged as a small dining situation. Visitors could press the button and watch the grinder add salt to the plate, turning a simple everyday action into a playful mechatronic interaction.</p>
+    </div>
+  </section>
+
+  <section class="salt-other-projects">
+    <h2 class="salt-other-projects__heading" appReveal>OTHER PROJECTS</h2>
+    <div class="salt-other-projects__grid">
+      <div class="salt-other-projects__card" role="button" (click)="navigateToMacroToMicro()" appReveal>
+        <img class="salt-other-projects__image-placeholder" src="assets/Macro%20to%20Micro%20Pictures%20/Thumbnail.png" alt="Macro to Micro">
+        <span class="salt-other-projects__label">MACRO TO MICRO</span>
+      </div>
+      <div class="salt-other-projects__card" role="button" (click)="navigateToWocy()" appReveal [appRevealDelay]="100">
+        <img class="salt-other-projects__image-placeholder" src="assets/Wocy%20Pictures/Thumbnail%20neu.png" alt="WOCY">
+        <span class="salt-other-projects__label">WOCY</span>
+      </div>
+      <div class="salt-other-projects__card" role="button" (click)="navigateToDryve()" appReveal [appRevealDelay]="200">
+        <img class="salt-other-projects__image-placeholder" src="assets/Dryve%20Pictures/Thumbnail%20Dryve.png" alt="DRYVE">
+        <span class="salt-other-projects__label">DRYVE</span>
+      </div>
+    </div>
+  </section>
+
+</app-page-container>

@@ -1,0 +1,87 @@
+@use '../shared-styles' as *;
+
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--page-padding-x);
+  height: 64px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  background: transparent;
+  box-sizing: border-box;
+
+  &__logo {
+    display: flex;
+    align-items: center;
+  }
+
+  &__logo-icon {
+    width: 32px;
+    height: 32px;
+    cursor: pointer;
+    fill: none;
+  }
+
+  &__logo-bg {
+    fill: url(#my-gradient);
+  }
+
+  &__logo-text {
+    color: $text-color;
+    fill: $text-color;
+    font-size: 0.9375rem;
+    font-family: sans-serif;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  &__nav-link {
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: $text-color;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease, font-weight 0.2s ease;
+
+    // Reserves the bold width so layout doesn't shift on hover
+    &::after {
+      display: block;
+      content: attr(data-text);
+      font-weight: 700;
+      visibility: hidden;
+      height: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    &:hover {
+      color: var(--color-accent, $color-red);
+      font-weight: 700;
+    }
+  }
+}
+
+.header__logo--light .header__logo-text {
+  color: $white-text-color;
+  fill: $white-text-color;
+}
+
+.header__nav--light .header__nav-link {
+  color: $white-text-color;
+
+  &:hover {
+    color: $white-text-color;
+    opacity: 0.85;
+  }
+}
+

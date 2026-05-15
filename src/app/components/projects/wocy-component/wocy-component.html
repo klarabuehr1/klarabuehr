@@ -1,0 +1,120 @@
+<app-page-container>
+  <div class="wocy-hero hero-full-bleed">
+    <img class="wocy-hero__image" src="assets/Wocy%20Pictures/Thumbnail%20neu%20groß.png" alt="WOCY">
+    <div class="wocy-hero__copy">
+      <h1 class="wocy-hero__title" appReveal>WOCY</h1>
+    </div>
+  </div>
+
+  <div class="wocy-tags">
+    <span class="wocy-tags__tag">Invention</span>
+    <span class="wocy-tags__tag">Application</span>
+    <span class="wocy-tags__tag">User Research</span>
+    <span class="wocy-tags__tag">UI/UX</span>
+  </div>
+
+  <section class="wocy-overview">
+    <h2 class="wocy-overview__heading" appReveal>OVERVIEW</h2>
+    <p class="wocy-overview__text" appReveal [appRevealDelay]="100">Wocy consists of a <strong>hormone measuring device</strong> and an <strong>app</strong> that work together to <strong>track</strong> often invisible and complex hormonal changes and make them easier to understand. Users can <strong>monitor</strong> whether their values are within a normal range, receive helpful <strong>tips</strong> when irregularities occur, and seek medical advice in more serious cases.</p>
+  </section>
+
+  <div class="wocy-info-cards">
+    <div class="wocy-info-card" appReveal>
+      <img class="wocy-info-card__icon" src="assets/icons/Duration.svg" alt="Duration">
+      <h3 class="wocy-info-card__title">DURATION</h3>
+      <p class="wocy-info-card__content">1 semester<br>09/25 - 02/26</p>
+    </div>
+    <div class="wocy-info-card" appReveal [appRevealDelay]="100">
+      <img class="wocy-info-card__icon" src="assets/icons/Team.svg" alt="Team">
+      <h3 class="wocy-info-card__title">TEAM</h3>
+      <p class="wocy-info-card__content">Klara Bühr<br>Julia Tischler<br>Lotta Hackius<br>Lea Hiller</p>
+    </div>
+    <div class="wocy-info-card" appReveal [appRevealDelay]="200">
+      <img class="wocy-info-card__icon" src="assets/icons/my responsibilities.svg" alt="My Responsibilities">
+      <h3 class="wocy-info-card__title">MY RESPONSIBILITIES</h3>
+      <p class="wocy-info-card__content">Topic Definition<br>Research<br>User Flow<br>Wireframes<br>App Design</p>
+    </div>
+    <div class="wocy-info-card" appReveal [appRevealDelay]="300">
+      <img class="wocy-info-card__icon" src="assets/icons/tools.svg" alt="Tools">
+      <h3 class="wocy-info-card__title">TOOLS</h3>
+      <p class="wocy-info-card__content">Figma<br>Figjam<br>Fusion360<br>After Effects<br>Blender</p>
+    </div>
+  </div>
+
+  <section class="wocy-process">
+    <div class="wocy-process__inner">
+      <h2 class="wocy-process__heading" appReveal>PROCESS</h2>
+      <div class="wocy-process__columns">
+        <div class="wocy-process__column" appReveal>
+          <h3 class="wocy-process__step-title">01 Brainstorming</h3>
+          <img class="wocy-process__image-placeholder" src="assets/Wocy%20Pictures/Brainstorming%201.png" alt="Brainstorming">
+          <p class="wocy-process__text">We began by brainstorming future-oriented ideas that could become realistic within the next 10-20 years. After exploring different fields, we focused on women’s health and the hormonal system.</p>
+        </div>
+        <div class="wocy-process__column" appReveal [appRevealDelay]="100">
+          <h3 class="wocy-process__step-title">02 Concept</h3>
+          <img class="wocy-process__image-placeholder wocy-process__image-placeholder--fit-width" src="assets/Wocy%20Pictures/Concept.png" alt="Concept">
+          <p class="wocy-process__text">Our concept supports women during menopause through a hormone measuring device, similar to a diabetes sensor. The collected data is visualized in an app, making hormonal changes easier to understand and manage.</p>
+        </div>
+        <div class="wocy-process__column" appReveal [appRevealDelay]="200">
+          <h3 class="wocy-process__step-title">03 Design</h3>
+          <img class="wocy-process__image-placeholder wocy-process__image-placeholder--fit-width" src="assets/Wocy%20Pictures/Implementation.png" alt="Implementation">
+          <p class="wocy-process__text">For the implementation, we started with wireframes to structure the key features and define the app layout. We then explored different visual design directions while also developing the design of the hormone measuring device.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wocy-outcome">
+    <h2 class="wocy-outcome__heading" appReveal>FINAL OUTCOME</h2>
+
+    <div class="wocy-outcome__video-wrapper" appReveal>
+      <iframe
+        class="wocy-outcome__video"
+        src="https://www.youtube.com/embed/Zg-xHpBMquI"
+        title="WOCY"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <div class="wocy-outcome__row" appReveal>
+      <img class="wocy-outcome__image" src="assets/Wocy%20Pictures/Explosionszeichnug%20Pflaster.png" alt="Explosionszeichnung">
+      <p class="wocy-outcome__text"><strong>Hormone Measuring Device</strong><br>The device is attached to the upper arm and connected to the app. A small needle inserts a thin sensor into the interstitial fluid, where it measures hormone levels and sends the data to the app.</p>
+    </div>
+
+    <div class="wocy-outcome__row wocy-outcome__row--reversed" appReveal>
+      <p class="wocy-outcome__text"><strong>Home</strong><br>The home screen shows hormone levels, energy, upcoming period, and cycle phase at a glance. If hormones fluctuate slightly, users are guided to the daily tips; if they fluctuate strongly, they can generate a PDF for their doctor. Mood <br>and symptoms can be logged for more personalized tips.</p>
+      <img class="wocy-outcome__image" src="assets/Wocy%20Pictures/Home.png" alt="Home">
+    </div>
+
+    <div class="wocy-outcome__row" appReveal>
+      <img class="wocy-outcome__image" src="assets/Wocy%20Pictures/Uebersicht.png" alt="Übersicht">
+      <p class="wocy-outcome__text"> <strong> Cycle Overview</strong><br>This screen shows familiar cycle information, similar to traditional period apps, but with greater accuracy through live hormone data.</p>
+    </div>
+
+    <div class="wocy-outcome__row wocy-outcome__row--reversed" appReveal>
+      <p class="wocy-outcome__text"><strong>Hormone Data</strong><br>Below the cycle overview, live hormone data is shown in more detail. Users can view current values, as well as weekly and monthly trends, to better understand changes and fluctuations. <br>If values slightly or strongly differ from the norm, the app shows which hormones are affected and how much they deviate.</p>
+      <img class="wocy-outcome__image" src="assets/Wocy%20Pictures/Hormondaten.png" alt="Hormondaten">
+    </div>
+  </section>
+
+  <section class="wocy-other-projects">
+    <h2 class="wocy-other-projects__heading" appReveal>OTHER PROJECTS</h2>
+    <div class="wocy-other-projects__grid">
+      <div class="wocy-other-projects__card" role="button" (click)="navigateToMacroToMicro()" appReveal>
+        <img class="wocy-other-projects__image-placeholder" src="assets/Macro%20to%20Micro%20Pictures%20/Thumbnail.png" alt="Macro to Micro">
+        <span class="wocy-other-projects__label">MACRO TO MICRO</span>
+      </div>
+      <div class="wocy-other-projects__card" role="button" (click)="navigateToDryve()" appReveal [appRevealDelay]="100">
+        <img class="wocy-other-projects__image-placeholder" src="assets/Dryve%20Pictures/Thumbnail%20Dryve.png" alt="DRYVE">
+        <span class="wocy-other-projects__label">DRYVE</span>
+      </div>
+      <div class="wocy-other-projects__card" role="button" (click)="navigateToSalt()" appReveal [appRevealDelay]="200">
+        <img class="wocy-other-projects__image-placeholder" src="assets/Salt./Thumbnail%20Salt.png" alt="SALT.">
+        <span class="wocy-other-projects__label">SALT.</span>
+      </div>
+    </div>
+  </section>
+
+</app-page-container>

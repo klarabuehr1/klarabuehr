@@ -1,0 +1,152 @@
+<app-page-container>
+  <div #heroScrollContainer class="hero-scroll-container">
+    <div class="home-image-placeholder">
+      <div class="home-image-copy">
+        <div class="home-title-clip">
+          <h1 #heroTitle class="shared-page-title home-page-title">Hello, I’m Klara</h1>
+        </div>
+        <div class="home-image-text-clip">
+          <p #heroText class="home-image-text">I'm interested in how people interact with systems, both physical and digital.
+            My work focuses on making these interactions clear, understandable, and intuitive.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="home-projects-heading-container">
+    <img #projectsHeading class="home-projects-heading" src="assets/svg/Projects.svg" alt="Projects">
+  </div>
+  <div class="home-projects-section">
+    <div class="home-thumbnail-wrapper" role="button" (click)="navigateToMacroToMicro()">
+      <img class="home-image-placeholder-2" src="assets/Macro%20to%20Micro%20Pictures%20/Thumbnail.png" alt="Macro to Micro">
+    </div>
+    <div class="home-project-content">
+      <div class="home-project-description" appReveal>MACRO TO MICRO</div>
+      <p class="home-project-subtitle" appReveal [appRevealDelay]="100">An interactive exhibit that shows how microplastics enter the human body through various routes.</p>
+      <app-button appReveal [appRevealDelay]="200" (pressed)="navigateToMacroToMicro()"></app-button>
+    </div>
+  </div>
+
+    <div class="home-projects-section home-projects-section-reversed">
+    <div class="home-project-content">
+      <div class="home-project-description" appReveal>WOCY</div>
+      <p class="home-project-subtitle" appReveal [appRevealDelay]="100">A wearable device and an app for tracking and understanding hormonal changes, with a focus on menopause.</p>
+      <app-button appReveal [appRevealDelay]="200" (pressed)="navigateToWocy()"></app-button>
+    </div>
+    <div class="home-thumbnail-wrapper home-thumbnail-wrapper--right" role="button" (click)="navigateToWocy()">
+      <img class="home-image-placeholder-2-right-aligned" src="assets/Wocy%20Pictures/Thumbnail%20neu.png" alt="WOCY">
+    </div>
+  </div>
+
+    <div class="home-projects-section">
+    <div class="home-thumbnail-wrapper" role="button" (click)="navigateToDryve()">
+      <img class="home-image-placeholder-2" src="assets/Dryve%20Pictures/Thumbnail%20Dryve.png" alt="DRYVE">
+    </div>
+    <div class="home-project-content">
+      <div class="home-project-description" appReveal>DRYVE</div>
+      <p class="home-project-subtitle" appReveal [appRevealDelay]="100">An experimental one-handed controller for a mobile robot, rethinking conventional controller concepts.</p>
+      <app-button appReveal [appRevealDelay]="200" (pressed)="navigateToDryve()"></app-button>
+    </div>
+  </div>
+
+      <div class="home-projects-section home-projects-section-reversed home-projects-section--last">
+    <div class="home-project-content">
+      <div class="home-project-description" appReveal>SALT.</div>
+      <p class="home-project-subtitle" appReveal [appRevealDelay]="100">An experimental device designed to operate a salt mill by replicating the imperfect, human motion of seasoning.</p>
+      <app-button appReveal [appRevealDelay]="200" (pressed)="navigateToSalt()"></app-button>
+    </div>
+    <div class="home-thumbnail-wrapper home-thumbnail-wrapper--right" role="button" (click)="navigateToSalt()">
+      <img class="home-image-placeholder-2-right-aligned" src="assets/Salt./Thumbnail%20Salt.png" alt="SALT." style="object-position: right center;">
+    </div>
+  </div>
+      <div id="about" class="home-projects-heading-container">
+        <img #aboutMeHeading class="home-projects-heading home-about-me-heading" src="assets/svg/About me.svg" alt="About me">
+      </div>
+  <div class="home-about-section">
+    <div class="home-about-slideshow">
+      @for (img of aboutImages; track img; let i = $index) {
+        <img
+          class="home-about-slideshow__img"
+          [class.home-about-slideshow__img--active]="i === currentAboutImageIndex()"
+          [src]="img"
+          alt="About me">
+      }
+    </div>
+    <div class="home-about-content">
+      <div class="home-about-text">
+        <p appReveal>Hello! I'm <span class="home-about-name">KLARA</span></p>
+        <p appReveal [appRevealDelay]="100">I'm an interaction design student at the HfG Schwäbisch Gmünd.</p>
+        <p appReveal [appRevealDelay]="200">In my free time, I play football, read, and explore creativity in different forms. I'm also involved in a youth organization, where I take on responsibility and contribute as part of a team.</p>
+      </div>
+      <div class="home-about-icons" appReveal [appRevealDelay]="400">
+        <a href="mailto:buehrklara@gmail.com" aria-label="E-Mail an Klara senden">
+          <img class="home-about-icon" src="assets/icons/Email.svg" alt="Email">
+        </a>
+        <a href="https://www.linkedin.com/in/klara-bühr-aa4831405" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profil von Klara öffnen">
+          <img class="home-about-icon" src="assets/icons/LinkedIn.svg" alt="LinkedIn">
+        </a>
+      </div>
+    </div>
+  </div>
+  <div id="contact" class="home-lets-work-together-container">
+    <img #letsWorkTogetherHeading class="home-projects-heading" src="assets/svg/Letsworktogether.svg" alt="Let's Work Together">
+  </div>
+  <div class="home-contact-form-section">
+    <form [formGroup]="contactForm" (ngSubmit)="onSubmit()" class="home-contact-form">
+      <div class="home-form-row">
+        <div class="home-form-group">
+          <label for="firstName" class="home-form-label">First name*</label>
+          <input 
+            id="firstName"
+            type="text" 
+            formControlName="firstName" 
+            class="home-form-input"
+            placeholder="John"
+          />
+        </div>
+        <div class="home-form-group">
+          <label for="lastName" class="home-form-label">Surname*</label>
+          <input 
+            id="lastName"
+            type="text" 
+            formControlName="lastName" 
+            class="home-form-input"
+            placeholder="Doe"
+          />
+        </div>
+      </div>
+
+      <div class="home-form-group">
+        <label for="email" class="home-form-label">Email*</label>
+        <input 
+          id="email"
+          type="email" 
+          formControlName="email" 
+          class="home-form-input"
+          placeholder="your@email.com"
+        />
+      </div>
+
+      <div class="home-form-group">
+        <label for="message" class="home-form-label">Message*</label>
+        <textarea 
+          id="message"
+          formControlName="message" 
+          class="home-form-textarea"
+          placeholder="your message to me"
+        ></textarea>
+      </div>
+
+      <button 
+        type="submit" 
+        class="home-form-submit"
+        [disabled]="isSubmitting"
+      >
+        {{ isSubmitting ? 'Sending...' : 'Send' }}
+      </button>
+
+      <div *ngIf="submitMessage" class="home-form-message">
+        {{ submitMessage }}
+      </div>
+    </form>
+  </div>
+</app-page-container>
